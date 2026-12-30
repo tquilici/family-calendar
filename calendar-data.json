@@ -1745,11 +1745,8 @@
       "desc": "",
       "date": "2027-02-12",
       "allDay": true,
-      "assignees": [
-        1,
-        10
-      ],
-      "updated": "2026-12-30T17:32:37.427Z"
+      "assignees": [],
+      "updated": "2026-12-30T17:33:15.485Z"
     }
   ],
   "nextPersonId": 11,
