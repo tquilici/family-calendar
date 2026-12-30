@@ -1737,8 +1737,21 @@
       "allDay": true,
       "assignees": [],
       "updated": "2026-12-30T17:31:00.270Z"
+    },
+    {
+      "id": 108,
+      "created": "2026-12-30T17:32:37.427Z",
+      "title": "Calcium Score MRI (7:20) AM",
+      "desc": "",
+      "date": "2027-02-12",
+      "allDay": true,
+      "assignees": [
+        1,
+        10
+      ],
+      "updated": "2026-12-30T17:32:37.427Z"
     }
   ],
   "nextPersonId": 11,
-  "nextId": 108
+  "nextId": 109
 }
